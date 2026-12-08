@@ -9,6 +9,7 @@
     {
       "name": "deslop-pocock",
       "source": "./",
+      "version": "1.3.2",
       "description": "Deslop mirror of Matt Pocock's agent skills: grilling, spec/ticket flows, TDD, code review, domain modelling and more.",
       "category": "engineering",
       "keywords": [
